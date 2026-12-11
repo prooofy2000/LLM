@@ -1,0 +1,723 @@
+{
+  "metadata": {
+    "total_questions": 100,
+    "distribution": {
+      "doc1.pdf (CCNA 200-301 OCG Vol 1 2e)": {
+        "easy": 13,
+        "mid": 13,
+        "hard": 14,
+        "unsolvable": 10,
+        "total": 50
+      },
+      "doc2.pdf (CCNP ENCOR 350-401 OCG 2e)": {
+        "easy": 13,
+        "mid": 13,
+        "hard": 14,
+        "unsolvable": 10,
+        "total": 50
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "CCNA-001",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "topic": "TCP/IP Layer Interactions",
+      "question": "When a web server's TCP process assigns sequence numbers 1, 2, and 3 to segments and the client's TCP process detects that segment 2 is missing and requests retransmission, what specific architectural interaction model is demonstrated between the two endpoints, and how does it differ from HTTP invoking TCP services on the server?"
+    },
+    {
+      "id": "CCNA-002",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "topic": "Ethernet Physical Media & Cabling",
+      "question": "Why does 10BASE-T and 100BASE-T Ethernet require a crossover cable when linking two Catalyst switches directly without Auto-MDIX, whereas linking a router Ethernet port to a Catalyst switch port uses a straight-through cable?"
+    },
+    {
+      "id": "CCNA-003",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "topic": "Optical Fiber Transmission Physics",
+      "question": "Explain the physical relationship between core diameter, light source technology, and modal dispersion/reflection angles when comparing multimode fiber to single-mode fiber in IEEE 802.3 standards."
+    },
+    {
+      "id": "CCNA-004",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "topic": "Ethernet Frame Error Handling",
+      "question": "When an Ethernet NIC receives a frame whose recalculated Frame Check Sequence (FCS) does not match the 4-byte FCS value in the trailer, what exact action does the Ethernet data-link layer take, and why does Ethernet not handle retransmission itself?"
+    },
+    {
+      "id": "CCNA-005",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "topic": "CSMA/CD and Shared Media",
+      "question": "In a legacy half-duplex Ethernet segment connected via a Layer 1 hub, what three sequential actions must transmitting nodes execute immediately after detecting a simultaneous transmission collision under CSMA/CD?"
+    },
+    {
+      "id": "CCNA-006",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "topic": "WAN Data-Link Encapsulation",
+      "question": "When an IPv4 packet travels from PC1 on an Ethernet LAN, across Router R1, over a point-to-point serial leased line running HDLC to Router R2, and onto PC2's Ethernet LAN, what happens to the original Ethernet header and IPv4 header at R1?"
+    },
+    {
+      "id": "CCNA-007",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "topic": "ARP and Layer 2/Layer 3 Resolution",
+      "question": "Before Router R3 forwards an IPv4 packet to directly connected host PC2 (150.150.4.10) on an Ethernet LAN with an empty ARP cache, what Layer 2 destination address is used in the initial ARP Request frame versus the subsequent ARP Reply frame?"
+    },
+    {
+      "id": "CCNA-008",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "topic": "IOS Configuration Modes & Navigation",
+      "question": "An engineer is inside console line configuration mode (`Switch(config-line)#`) on a Cisco Catalyst switch. Contrast the exact navigation effect of typing `exit` once versus typing `end` or pressing `Ctrl+Z`."
+    },
+    {
+      "id": "CCNA-009",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "topic": "IEEE Autonegotiation and Parallel Detection",
+      "question": "If a Catalyst 10/100/1000 switch port has autonegotiation enabled and is connected to a legacy host manually locked to 100 Mbps Full Duplex (with autonegotiation disabled), what speed and duplex will the switch port select via parallel detection, and why?"
+    },
+    {
+      "id": "CCNA-010",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "topic": "802.1Q Trunking and Native VLAN",
+      "question": "How does an IEEE 802.1Q trunk port handle frames belonging to the configured Native VLAN compared to frames belonging to non-native VLANs when forwarding traffic between two switches?"
+    },
+    {
+      "id": "CCNA-011",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "topic": "STP Port Roles and Root Election",
+      "question": "In Spanning Tree Protocol (802.1D) and RSTP (802.1w), what two components make up the 8-byte Bridge ID (BID) without extended system ID, and how is the Root Switch elected among competing switches?"
+    },
+    {
+      "id": "CCNA-012",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "topic": "OSPF Neighbor Discovery & Hello Multicast",
+      "question": "In OSPFv2, to what specific IPv4 multicast address are periodic Hello messages transmitted on an Ethernet broadcast segment, and what happens if a neighbor's Hello packets stop arriving before the Dead interval expires?"
+    },
+    {
+      "id": "CCNA-013",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "topic": "IPv6 Neighbor Discovery Protocol (NDP)",
+      "question": "Which two ICMPv6 Neighbor Discovery Protocol (NDP) message types replace IPv4 ARP Request and ARP Reply functionality on an IPv6 Ethernet segment, and what is the primary role of Duplicate Address Detection (DAD)?"
+    },
+    {
+      "id": "CCNA-014",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "topic": "DTP Trunk Negotiation States",
+      "question": "Two Catalyst switches (SW1 and SW2) are connected via GigabitEthernet0/1 on both sides with factory-default switchport settings (`switchport mode dynamic auto`). Explain the resulting operational mode, operational trunking encapsulation, and whether multi-VLAN traffic traverses the link."
+    },
+    {
+      "id": "CCNA-015",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "topic": "STP Root Port Tiebreakers",
+      "question": "Non-root switch SW3 has two paths to the Root Bridge that yield an identical cumulative root path cost of 8. List in exact order of evaluation the three tiebreakers SW3 uses to select its single Root Port."
+    },
+    {
+      "id": "CCNA-016",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "topic": "STP BPDU Filter Global vs. Interface Behavior",
+      "question": "Compare the operational behavior of enabling BPDU Filter globally (`spanning-tree portfast bpdufilter default`) versus enabling it directly on a PortFast-enabled interface (`spanning-tree bpdufilter enable`) when an incoming BPDU is received."
+    },
+    {
+      "id": "CCNA-017",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "topic": "EtherChannel Verification and Status Flags",
+      "question": "In the output of `show etherchannel summary` on a Catalyst switch, a PortChannel interface shows status `(SU)` and its two member GigabitEthernet ports show flag `(P)`. What do `(SU)` and `(P)` specifically signify about the operational state and layer of the bundle?"
+    },
+    {
+      "id": "CCNA-018",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "topic": "Classful Bit Breakdown & Subnetting Analysis",
+      "question": "Given host IP address `10.55.66.77` with subnet mask `255.255.255.0`, analyze the address using classful addressing rules to determine the exact number of Network (N), Subnet (S), and Host (H) bits."
+    },
+    {
+      "id": "CCNA-019",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "topic": "Resident Subnet Calculation (Decimal Method)",
+      "question": "Using the magic-number decimal process, calculate the exact Subnet ID, Subnet Broadcast Address, and usable host IP range for host `172.16.150.41` with subnet mask `255.255.192.0`."
+    },
+    {
+      "id": "CCNA-020",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "topic": "Static Host Routes & Longest Prefix Match",
+      "question": "Router R1 learns `172.16.10.0/26` via OSPF (`[110/3] via 172.16.5.3`) and also has a configured static route `ip route 172.16.10.4 255.255.255.255 172.16.4.2`. Explain why both routes coexist in R1's routing table despite different Administrative Distances, and which path R1 uses for packets destined to `172.16.10.4` versus `172.16.10.5`."
+    },
+    {
+      "id": "CCNA-021",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "topic": "Router-on-a-Stick (ROAS) Configuration",
+      "question": "When configuring Router-on-a-Stick on Router B1's `GigabitEthernet0/0/0` interface to route between VLAN 10 (`10.1.10.1/24`) and VLAN 20 (`10.1.20.1/24`), why must the physical interface `G0/0/0` have no IP address configured, and what three subinterface commands are required for each VLAN?"
+    },
+    {
+      "id": "CCNA-022",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "topic": "Layer 3 EtherChannel Configuration Order",
+      "question": "When converting two physical switch ports (`Gi1/0/1` and `Gi1/0/2`) into a static Layer 3 routed EtherChannel (`Port-channel 1`), why is the order of applying `no switchport` relative to `channel-group 1 mode on` critical, and can the channel-group number differ on the neighboring switch?"
+    },
+    {
+      "id": "CCNA-023",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "topic": "OSPF DR/BDR Election & 2-Way State",
+      "question": "On a shared multi-access Ethernet segment with four OSPFv2 routers (R1, R2 as DROthers; R3 as BDR; R4 as DR), `show ip ospf interface brief` on R1 displays `Nbrs F/C` as `2/3` on `Gi0/0`. Explain why R1 has 3 neighbors but only 2 are in the `FULL` state."
+    },
+    {
+      "id": "CCNA-024",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "topic": "OSPF Interface-Level vs. Network Command Verification",
+      "question": "An engineer migrates OSPFv2 configuration from `network 10.1.0.0 0.0.255.255 area 0` to interface-level `ip ospf 1 area 0`. How does the output of `show ip protocols` explicitly distinguish between interfaces enabled via the `network` command versus explicit interface configuration?"
+    },
+    {
+      "id": "CCNA-025",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "topic": "Modified EUI-64 Interface ID Generation",
+      "question": "Router R1's `GigabitEthernet0/1` has MAC address `5055.4444.3333` and is configured with `ipv6 address 2000:1:1:1::/64 eui-64`. Derive the exact 128-bit IPv6 unicast address assigned to the interface, showing the bit-flip transformation."
+    },
+    {
+      "id": "CCNA-026",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "topic": "DHCPv6 Relay Agent Packet Addressing",
+      "question": "When Host A sends a DHCPv6 Solicit message on a local LAN and Router R1 acts as a DHCPv6 relay agent (`ipv6 dhcp relay destination 2001:DB8:1111:2::8` on `G0/0/0`), how do the IPv6 source and destination addresses of the Solicit packet change before and after R1 relays it?"
+    },
+    {
+      "id": "CCNA-027",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "topic": "Asymmetric Trunking Mismatch & Native VLAN Behavior",
+      "question": "Switch SW1 is configured with `switchport mode trunk` and `switchport nonegotiate` (Native VLAN 1), while connected switch SW2 is configured with `switchport mode dynamic desirable` (Native VLAN 1). Both interfaces report `up/up` (`connected`). Diagnose what happens to untagged VLAN 1 frames versus tagged VLAN 20 frames sent from SW1 to SW2, and explain why."
+    },
+    {
+      "id": "CCNA-028",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "topic": "PortFast + BPDU Guard vs. Global Defaults in Show Output",
+      "question": "On Catalyst switch SW1, `Gi1/0/7` has interface commands `spanning-tree portfast` and `spanning-tree bpduguard enable`, while `Gi1/0/8` has no interface STP commands and relies on global `spanning-tree portfast default` and `spanning-tree portfast bpduguard default`. How does `show spanning-tree interface` differentiate the two interfaces, and what happens to `Gi1/0/8` if it is configured as a trunk port?"
+    },
+    {
+      "id": "CCNA-029",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "topic": "Enterprise Subnetting Design with Growth Constraints",
+      "question": "An enterprise uses private Class B network `172.23.0.0` with a single subnet mask across the entire network. Current requirements call for 100 subnets and 500 hosts in the largest subnet, plus mandatory 50% growth in both the number of subnets and hosts per subnet. Determine mathematically how many subnet masks satisfy all constraints."
+    },
+    {
+      "id": "CCNA-030",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "topic": "SVI Autostate Troubleshooting",
+      "question": "On a Layer 3 Catalyst switch with `ip routing` enabled, `interface vlan 20` is configured with `ip address 10.1.20.1 255.255.255.0` and `no shutdown`, yet `show ip interface brief` shows `Vlan20` as `up/down` and `10.1.20.0/24` is absent from the routing table. Assuming VLAN 20 exists in the VLAN database and autostate is at default, identify all conditions required to bring `Vlan20` to `up/up` and how disabling autostate alters this requirement."
+    },
+    {
+      "id": "CCNA-031",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "topic": "Windows DHCP Failure & APIPA Diagnostics",
+      "question": "A Windows workstation configured for DHCP fails to reach a DHCP server due to an upstream VLAN mismatch. When running `ipconfig /all` and `route print`, what exact IPv4 address range, subnet mask, default gateway, and routing table behavior will the Windows host exhibit?"
+    },
+    {
+      "id": "CCNA-032",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "topic": "OSPF SPF Cumulative Cost Calculation (Asymmetric Costs)",
+      "question": "In an OSPFv2 topology, Router R1 can reach `172.16.3.0/24` (attached to R8) via three paths: Path A (`R1-R7-R8`) where outgoing interface costs are `R1->R7 = 10`, `R7->R8 = 180`, and `R8->LAN = 10` (with incoming cost `R7->R1 = 5`); Path B (`R1-R5-R6-R8`) with outgoing costs `20, 30, 40, 10`; and Path C (`R1-R2-R3-R4-R8`) with outgoing costs `30, 20, 30, 60, 10`. Which path does R1 install in its routing table, what is its exact metric, and why is `R7->R1 = 5` ignored?"
+    },
+    {
+      "id": "CCNA-033",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "topic": "OSPF Duplicate Router ID Troubleshooting",
+      "question": "Routers R1 and R3 on the same Ethernet broadcast segment both display `Routing Process \"ospf 1\" with ID 1.1.1.1` in `show ip ospf`, generating `%OSPF-4-DUP_RTRID_NBR`. After configuring `router-id 3.3.3.3` under `router ospf 1` on R3, why do R1 and R3 still fail to form a neighbor adjacency, and what exact EXEC command resolves it?"
+    },
+    {
+      "id": "CCNA-034",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "topic": "OSPF Neighbors Forming Without Route Exchange (MTU & Network Type)",
+      "question": "Identify two distinct OSPFv2 misconfigurations between two directly connected Ethernet routers that allow them to discover each other as neighbors (or reach FULL/EXSTART) yet prevent IP routes from being successfully installed into their IPv4 routing tables, and explain the mechanism for each."
+    },
+    {
+      "id": "CCNA-035",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "topic": "IPv6 Address Compression, Expansion & Prefix Calculation",
+      "question": "Given the abbreviated IPv6 address `2001:DB8:0:45:0:0:A:1/56`, expand it to its full 32-hex-digit representation, calculate the exact 128-bit IPv6 Subnet Prefix (Subnet ID) in abbreviated CIDR notation, and explain why a `/56` prefix is harder to calculate than a `/64` prefix."
+    },
+    {
+      "id": "CCNA-036",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "topic": "IPv6 DAD Tentative State in Interface Output",
+      "question": "Immediately after configuring `ipv6 address 2001:DB8:1111:1::/64 eui-64` on R1's `G0/0/0`, `show interfaces g0/0/0` displays `[EUI/TEN]` next to the global unicast address, whereas seconds later it displays `[EUI]`. What does `TEN` signify, what protocol process transitions it out of that state, and can R1 route user traffic using that address while `TEN` is present?"
+    },
+    {
+      "id": "CCNA-037",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "topic": "Solicited-Node Multicast Address Derivation",
+      "question": "A router interface is assigned the global unicast IPv6 address `2001:DB8:1111:1:1234:56FF:FE78:9ABC/64`. Derive the exact IPv6 solicited-node multicast address the interface automatically joins, and explain how NDP uses this address during Neighbor Solicitation."
+    },
+    {
+      "id": "CCNA-038",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "topic": "SLAAC with Stateless DHCPv6 vs. RDNSS (RA Flags)",
+      "question": "Compare how an IPv6 host obtains its DNS server IPv6 address when an enterprise deploys SLAAC + Stateless DHCPv6 versus SLAAC + RA-based DNS configuration (RDNSS), specifying the exact Router Advertisement (RA) flags (`M` and `O`) involved."
+    },
+    {
+      "id": "CCNA-039",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "topic": "IPv6 Static Route Syntax with Link-Local Next Hop",
+      "question": "An engineer attempts to configure a static IPv6 route on R1 using a neighbor's Link-Local Address by entering `ipv6 route 2001:db8:1111:3::/64 fe80::ff:fe01:3` and receives `% Interface has to be specified for a link-local nexthop`. Next, the engineer enters `ipv6 route 2001:db8:1111:3::/64 fe80::ff:fe01:3 g0/0/2` and receives `% Invalid input detected at '^' marker`. Explain both errors and provide the exact valid syntax."
+    },
+    {
+      "id": "CCNA-040",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "topic": "Connected and Local (/128) Routes in IPv6 Routing Table",
+      "question": "When R1's `GigabitEthernet0/0/0` is configured with `ipv6 address 2001:DB8:1111:1::1/64` and `no shutdown`, what two automatic routes (`C` and `L`) are injected into R1's IPv6 routing table, what prefix lengths do they use, and what is the specific purpose of the `L` route?"
+    },
+    {
+      "id": "CCNA-041",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Missing Switch MAC Table & Port State",
+      "question": "On Catalyst switch SW1, PC-A (`0200.1111.1111`) sends a unicast Ethernet frame destined to PC-B (`0200.2222.2222`) into interface `Gi1/0/1` in VLAN 10. Determine the exact physical egress port(s) out of which SW1 forwards this frame."
+    },
+    {
+      "id": "CCNA-042",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Contradictory / Impossible IPv4 Subnetting Requirements",
+      "question": "Design a single-mask IPv4 subnetting scheme for the private Class C network `192.168.10.0` that provides at least 10 usable subnets while supporting at least 30 usable host IP addresses per subnet."
+    },
+    {
+      "id": "CCNA-043",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Under-Specified RSTP Root Port Election",
+      "question": "In a three-switch RSTP topology (SW1, SW2, SW3) where SW1 is the Root Bridge with Bridge ID `32769:0011.1111.1111`, SW3 connects to SW1 via `Gi0/1` (1 Gbps) and to SW2 via `Gi0/2` (1 Gbps). SW2 connects to SW1 via `Gi0/1` (10 Gbps). Determine which port SW3 elects as its Root Port if SW2's Bridge ID is unknown and SW1's port priorities are non-default."
+    },
+    {
+      "id": "CCNA-044",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Missing Interface Bandwidth / Reference Bandwidth in OSPF",
+      "question": "Router R1 has `auto-cost reference-bandwidth 10000` configured under `router ospf 1`. Calculate the exact OSPF interface cost of `TenGigabitEthernet1/0/1` on R1 if the interface's configured `bandwidth` value is unspecified and could have been manually overridden."
+    },
+    {
+      "id": "CCNA-045",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Missing Prefix Length for Resident Subnet Calculation",
+      "question": "A troubleshooting ticket reports that Host X has IPv4 address `172.20.145.67` and cannot ping its default gateway `172.20.144.1`. Without knowing the configured subnet mask on either Host X or the router interface, determine conclusively whether `172.20.145.67` and `172.20.144.1` reside in the same IPv4 subnet."
+    },
+    {
+      "id": "CCNA-046",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Unresolvable EtherChannel Negotiation Mode Mismatch",
+      "question": "Two Catalyst switches (SW1 and SW2) are connected via two links (`Gi0/1` and `Gi0/2`). SW1 is configured with `channel-group 1 mode passive` (LACP) and SW2 is configured with `channel-group 1 mode auto` (PAgP). Calculate the aggregate Layer 2 bandwidth of the active EtherChannel bundle."
+    },
+    {
+      "id": "CCNA-047",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Missing MAC Address for Modified EUI-64 Derivation",
+      "question": "Router R2's `GigabitEthernet0/2` interface is configured with `ipv6 address 2001:DB8:ABCD:12::/64 eui-64` and uses its factory burned-in MAC address. Compute the exact 128-bit Global Unicast Address assigned to `GigabitEthernet0/2`."
+    },
+    {
+      "id": "CCNA-048",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Missing Next-Hop Reachability / ARP State for Static Route",
+      "question": "Router R1 has a configured static route `ip route 192.168.50.0 255.255.255.0 10.1.12.2`. Determine whether this static route currently appears in R1's `show ip route` output without knowing the operational status (`up/up` vs. `down/down`) or IP/mask configuration of R1's local interfaces."
+    },
+    {
+      "id": "CCNA-049",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Out-of-Scope CCNA Volume 2 Topic (BGP / Wireless WLC Internals)",
+      "question": "Using only the material covered in *CCNA 200-301 Official Cert Guide, Volume 1, Second Edition*, provide the Cisco IOS CLI commands to configure CAPWAP discovery and WPA3-Enterprise 802.1X authentication on a Cisco Catalyst 9800 Wireless LAN Controller."
+    },
+    {
+      "id": "CCNA-050",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Missing Reverse-Route Information in Extended Ping Failure",
+      "question": "An engineer executes a standard `ping 10.1.4.10` from Host A (`10.1.1.10`) across three routers (R1, R2, R3) and receives `.....` (100% packet loss). Assuming all physical links are `up/up` and R1, R2, and R3 have valid forward routes to `10.1.4.0/24`, identify the exact single router whose missing return route caused the ping failure without running extended ping or inspecting routing tables."
+    },
+    {
+      "id": "CCNP-001",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "topic": "Cisco Express Forwarding (CEF) Architecture",
+      "question": "Describe the two primary software tables that comprise Cisco Express Forwarding (CEF) on an IOS XE router, and explain how a recursive static route's adjacency pointer is resolved between them."
+    },
+    {
+      "id": "CCNP-002",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "topic": "STP Loop Guard Mechanism",
+      "question": "How does STP Loop Guard protect a switched network against unidirectional link failures on root or alternate ports, what state does it place the affected port into, and why must it never be enabled on a PortFast port?"
+    },
+    {
+      "id": "CCNP-003",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "topic": "Multiple Spanning Tree (MST) & PVST Simulation",
+      "question": "When integrating an MST region with a legacy PVST+/RPVST+ domain, how does the MST boundary's PVST simulation mechanism interact with VLAN 1 versus non-VLAN 1 instances when the MST region is NOT the root bridge for any VLAN?"
+    },
+    {
+      "id": "CCNP-004",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "topic": "EIGRP Classic vs. Wide Metrics Scalability",
+      "question": "Why do EIGRP classic metrics fail to differentiate between an 11 Gbps interface and a 50 Gbps interface, and what scaling constant does EIGRP Wide Metrics introduce to support interface speeds up to 655 Tbps?"
+    },
+    {
+      "id": "CCNP-005",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "topic": "OSPF Loopback Network Type Advertisement",
+      "question": "By default, when a Loopback interface is configured with a `/24` IPv4 mask and advertised into OSPFv2, what prefix length do neighboring OSPF routers install in their routing tables, and what interface command overrides this behavior to advertise the true `/24` mask?"
+    },
+    {
+      "id": "CCNP-006",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "topic": "OSPFv3 Address Families (IPv4 and IPv6)",
+      "question": "How does OSPFv3 support routing for both IPv4 and IPv6 unicast prefixes simultaneously on an IOS XE router, and what does `show ospfv3 interface brief` display when both address families are active on `GigabitEthernet0/1`?"
+    },
+    {
+      "id": "CCNP-007",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "topic": "BGP AIGP Path Attribute",
+      "question": "What problem does the BGP Accumulated Interior Gateway Protocol (AIGP) optional nontransitive path attribute solve in large-scale multi-AS administrative domains where standard BGP path selection ignores IGP metrics?"
+    },
+    {
+      "id": "CCNP-008",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "topic": "PIM Sparse Mode SPT Switchover",
+      "question": "In Protocol Independent Multicast Sparse Mode (PIM-SM), what triggers a Last-Hop Router (LHR) to initiate a Shortest Path Tree (SPT) switchover away from the Rendezvous Point Tree (RPT), and how does it prevent duplicate multicast traffic?"
+    },
+    {
+      "id": "CCNP-009",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "topic": "Single-Rate vs. Two-Rate Three-Color QoS Policers",
+      "question": "Contrast how a single-rate three-color marker/policer (RFC 2697) versus a two-rate three-color marker/policer (RFC 2698) handles excess traffic bursts using `Bc`, `Be`, `CIR`, and `PIR`."
+    },
+    {
+      "id": "CCNP-010",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "topic": "GRE over IPsec Transport vs. Tunnel Mode",
+      "question": "Compare packet encapsulation and encryption boundaries between GRE over IPsec in Transport Mode versus Tunnel Mode (IPsec over GRE), including the outer IP protocol number used in both cases."
+    },
+    {
+      "id": "CCNP-011",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "topic": "Cisco SD-WAN Local vs. Centralized Policies",
+      "question": "In Cisco SD-WAN architecture, distinguish between where Local Policies and Centralized Policies are processed and enforced across vManage, vSmart controllers, and WAN Edge routers."
+    },
+    {
+      "id": "CCNP-012",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "topic": "Cisco TrustSec SXP (Security Group Tag Exchange Protocol)",
+      "question": "In a Cisco TrustSec deployment, what is the purpose of SXP (SGT Exchange Protocol), and how does it operate between an SXP Speaker and an SXP Listener when an access switch lacks hardware inline tagging capability?"
+    },
+    {
+      "id": "CCNP-013",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "topic": "SNMP vs. NETCONF Architectural Comparison",
+      "question": "Compare SNMP and NETCONF across five architectural dimensions: resource identification, data modeling language, encoding format, transport protocol stack, and transactional execution behavior."
+    },
+    {
+      "id": "CCNP-014",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "topic": "MST Region as Root Bridge Load Balancing",
+      "question": "When an MST region acts as the root bridge for a topology connected to a legacy PVST+ switch (SW3) via two redundant uplinks, how does the MST region appear to SW3, and how can SW3 load-balance traffic per VLAN across those uplinks?"
+    },
+    {
+      "id": "CCNP-015",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "topic": "Null0 Summary Static Route Loop Prevention",
+      "question": "Router R1 has a default route `ip route 0.0.0.0 0.0.0.0 Gi0/0 192.168.1.2` and a specific route `ip route 172.16.3.0 255.255.255.0 Gi0/2 172.16.1.2`. Explain how adding `ip route 172.16.0.0 255.255.240.0 Null0` prevents a routing loop when packets arrive for unallocated subnet `172.16.5.5`."
+    },
+    {
+      "id": "CCNP-016",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "topic": "EIGRP Classic Metric Calculation",
+      "question": "Using the default EIGRP K values ($K_1=1, K_2=0, K_3=1, K_4=0, K_5=0$), calculate the exact EIGRP classic metric for a 3-hop GigabitEthernet path where each link has a bandwidth of 1,000,000 kbps and an interface delay of 10 $\mu$s."
+    },
+    {
+      "id": "CCNP-017",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "topic": "BGP Aggregation with AS_SET Loop Prevention",
+      "question": "Router R2 (AS 65200) aggregates component routes from R1 (AS 65100), R2 (AS 65200), and R3 (AS 65300) into `192.168.0.0/16` using the `as-set` keyword, and advertises the aggregate to R3. Explain why `192.168.0.0/16` disappears from R3's BGP table."
+    },
+    {
+      "id": "CCNP-018",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "topic": "BGP Best-Path Selection Order (Weight, Local Pref, Local Origination)",
+      "question": "On Router R4, two valid BGP paths exist for `172.16.1.0/24`: Path 1 is learned via iBGP from `192.168.6.6` with `localpref 333` and AS_PATH `300 100`; Path 2 is learned via eBGP from `100.64.24.2` with `localpref 111` and AS_PATH `200 100` (both default Weight 0). Which path wins and why? Additionally, list the three-tier preference order for locally originated routes."
+    },
+    {
+      "id": "CCNP-019",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "topic": "QoS Default Bc and Be Calculation",
+      "question": "An engineer configures `police cir 50000000` inside a policy-map class on an IOS XE router without explicitly specifying `bc` or `be` byte values. Using Cisco's default formula (`CIR / 32`), calculate the exact `bc` and `be` values shown in `show policy-map`."
+    },
+    {
+      "id": "CCNP-020",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "topic": "RF Link Budget and EIRP Calculation",
+      "question": "A wireless transmitter outputs `20 dBm` (100 mW) into a transmit cable with `2 dB` loss connected to a `4 dBi` gain antenna. The RF signal experiences `69 dB` of free-space path loss before reaching a `4 dBi` receive antenna and a `2 dB` receive cable loss. Calculate both the EIRP at the transmitting antenna and the Received Signal Strength (RSSI) at the receiver."
+    },
+    {
+      "id": "CCNP-021",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "topic": "Autonomous AP Roaming Frame Forwarding",
+      "question": "In an autonomous wireless deployment with AP-1 and AP-2 sharing SSID `Staff` on subnet `192.168.100.0/24`, Client-1 roams from AP-1 to AP-2. What specific 802.11 management frame does Client-1 send to AP-2 (versus an initial join), and how does AP-1 handle buffered frames destined for Client-1 immediately after the roam?"
+    },
+    {
+      "id": "CCNP-022",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "topic": "Flexible NetFlow Configuration & Cache Aging",
+      "question": "In Flexible NetFlow on IOS XE, after creating a custom flow record and a flow monitor (`CUSTOM1`) with an active timeout of 60 seconds and an inactive timeout of 15 seconds, how is the monitor applied to an interface, and what triggers a flow entry to expire under `Active timeout` versus `Inactive timeout`?"
+    },
+    {
+      "id": "CCNP-023",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "topic": "Control Plane Policing (CoPP) Violate-Action Strategy",
+      "question": "When deploying a new Control Plane Policing (CoPP) policy-map (`POLICY-CoPP`) on a production IOS XE router, why is `violate-action transmit` initially configured for critical control/management classes (`CLASS-CoPP-IPsec`, `CLASS-CoPP-Management`), whereas `CLASS-CoPP-ICMP` uses `violate-action drop`?"
+    },
+    {
+      "id": "CCNP-024",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "topic": "Puppet Bolt Architecture & Execution Modes",
+      "question": "How does Puppet Bolt execute immediate configuration changes and service tasks on network nodes without requiring a Puppet Server or Puppet Agent, and what are its two operational task execution modes?"
+    },
+    {
+      "id": "CCNP-025",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "topic": "Enterprise Two-Tier (Collapsed Core) Architecture",
+      "question": "In Cisco's enterprise campus design model, how does a Two-Tier (Collapsed Core) architecture consolidate traditional three-tier layers, and what key functional modules connect to the Core/Distribution layer in a complete enterprise network architecture?"
+    },
+    {
+      "id": "CCNP-026",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "topic": "Static NAT Inside vs. Outside Directionality",
+      "question": "When examining `show tcp brief` on R1 (`10.123.4.1`) during a Telnet session initiated from R7 (`10.78.9.7`), the foreign address appears as `10.78.9.7.49024`. Explain how Inside Static NAT differs from Outside Static NAT in terms of address translation mapping."
+    },
+    {
+      "id": "CCNP-027",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "topic": "CEF Recursive Lookup & Adjacency Resolution Failure Scenarios",
+      "question": "In Software CEF, prefix `172.16.10.0/24` has a static route pointing to recursive next-hop `10.40.40.254`, which is reachable via an OSPF route `10.40.40.0/24` with next-hop `10.10.10.254`. Trace the exact multi-table lookup sequence across the RIB, FIB, ARP table, MAC address table, and Adjacency Information Base (AIB) required to build the Layer 2 rewrite header."
+    },
+    {
+      "id": "CCNP-028",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "topic": "Loop Guard + BPDU Filter Interaction Diagnostics",
+      "question": "On Catalyst switch SW2, `Gi1/0/1` is the Root Port with `spanning-tree guard loop` configured. An administrator then enters `spanning-tree bpdufilter enable` on `Gi1/0/1`. Predict the exact syslog message, port role, port status (`BKN*`), and inconsistency flag (`*LOOP_Inc`) shown in `show spanning-tree vlan 1`, and explain the root cause."
+    },
+    {
+      "id": "CCNP-029",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "topic": "MST Boundary VLAN 1 PVST Simulation Lockout",
+      "question": "An MST region connects to a PVST+ switch domain where the PVST+ domain is the root bridge for VLAN 1, while the MST region is configured with a lower bridge priority for VLAN 10 than the PVST+ switch. Explain why the MST boundary port enters a root-inconsistent/blocking state for all VLANs rather than forwarding VLAN 10."
+    },
+    {
+      "id": "CCNP-030",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "topic": "OSPF Network Type Mismatch on Loopback vs. Point-to-Point",
+      "question": "R1 (`Lo0: 192.168.1.1/24`, default OSPF network type `LOOPBACK`) and R2 (`Lo0: 192.168.2.2/24`, configured with `ip ospf network point-to-point`) exchange routes over an OSPFv2 adjacency. Compare the exact prefixes and mask lengths installed in R1's and R2's routing tables (`show ip route ospf`) and explain why they differ."
+    },
+    {
+      "id": "CCNP-031",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "topic": "OSPFv3 Dual-Stack Address Family Routing Table Verification",
+      "question": "On an IOS XE router running OSPFv3 with both `address-family ipv4 unicast` and `address-family ipv6 unicast` enabled, an administrator runs `show ip route ospf` and sees no OSPFv3-learned IPv4 routes, even though `show ospfv3 interface brief` shows `FULL` adjacencies for the `ipv4` AF. What exact verification command displays those routes, and why does `show ip route ospf` omit them?"
+    },
+    {
+      "id": "CCNP-032",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "topic": "BGP Aggregate AS_SET Loop Avoidance vs. Route Filtering",
+      "question": "In a three-AS BGP topology (`AS 65100` -- `AS 65200` -- `AS 65300`), R2 in `AS 65200` configures `aggregate-address 192.168.0.0 255.255.0.0 summary-only as-set` covering `192.168.1.1/32` (AS 65100), `192.168.2.2/32` (AS 65200), and `192.168.3.3/32` (AS 65300). Detail the exact `AS_Path` attribute attached to `192.168.0.0/16` in R2's BGP table, and explain the dual impact on R3 (`AS 65300`) when `summary-only` and `as-set` are combined."
+    },
+    {
+      "id": "CCNP-033",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "topic": "PIM-SM SPT Switchover When Shortest Path Traverses the RP",
+      "question": "In a PIM-SM multicast topology where R1 is the First-Hop Router (FHR), R2 is the Rendezvous Point (RP), and R4 is the Last-Hop Router (LHR), the direct link between R1 and R4 is shut down so that the shortest unicast path from R4 to the source passes directly through R2 (the RP). Does R4 still execute an SPT switchover upon receiving multicast traffic, and what PIM Join/Prune messages are generated?"
+    },
+    {
+      "id": "CCNP-034",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "topic": "GRE over IPsec Transport Mode vs. Tunnel Mode Overhead & Routing",
+      "question": "Compare the exact header stack (from outer IP header to original IP payload) of a packet traversing a GRE over IPsec tunnel configured in IPsec Transport Mode versus IPsec Tunnel Mode, and identify which IP header is visible to intermediate transit routers for routing decisions in each mode."
+    },
+    {
+      "id": "CCNP-035",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "topic": "Cisco SD-WAN Cloud OnRamp for SaaS Path Selection",
+      "question": "How does Cisco SD-WAN Cloud OnRamp for SaaS dynamically optimize Application Quality of Experience (QoE) across multiple Internet circuits, what three real-time performance telemetry metrics does it evaluate, and how does it handle load balancing?"
+    },
+    {
+      "id": "CCNP-036",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "topic": "TrustSec Inline Tagging vs. SXP Binding Propagation",
+      "question": "Host A (`10.1.1.1`, SGT 123) connects to an SGT-capable access switch, while Host B (`10.1.2.1`, SGT 456) connects to a legacy non-SGT-capable switch acting as an SXP Speaker to an upstream SGT-capable distribution switch (SXP Listener). Trace how packets from Host A versus Host B are tagged with SGTs as they traverse the upstream infrastructure toward destination `10.2.2.2`."
+    },
+    {
+      "id": "CCNP-037",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "topic": "NETCONF RPC XML Payload & Parallel Transaction Semantics",
+      "question": "Examine an RFC 4741 NETCONF `<rpc-reply message-id=\"101\" xmlns=\"urn:ietf:params:xml:ns:netconf:base:1.0\">` message. Explain NETCONF's transactional atomicity, ordering guarantees across multiple devices, and how parallel NETCONF transactions modifying disjoint configuration subtrees on the same device interact."
+    },
+    {
+      "id": "CCNP-038",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "topic": "RF Free-Space Path Loss Distance Estimation from Link Budget",
+      "question": "Given an RF link budget where `Tx Power = 20 dBm`, `Tx Cable Loss = 2 dB`, `Tx Antenna Gain = 4 dBi`, `Rx Antenna Gain = 4 dBi`, `Rx Cable Loss = 2 dB`, and measured `Rx Signal = -45 dBm`, calculate the exact Free-Space Path Loss (FSPL) in dB and state the approximate physical Wi-Fi propagation distance range corresponding to that loss."
+    },
+    {
+      "id": "CCNP-039",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "topic": "CoPP Class-Default Monitoring & Rate-Limiting Design",
+      "question": "In a Control Plane Policing (CoPP) policy-map (`POLICY-CoPP`), `CLASS-CoPP-ICMP` polices at `8000` bps (`conform-action transmit exceed-action transmit violate-action drop`), while `class-default` is retained at the bottom of the policy-map. Explain the operational security rationale for permitting a minimal monitored rate in `class-default` rather than dropping all unmatched control-plane traffic immediately."
+    },
+    {
+      "id": "CCNP-040",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "topic": "EIGRP Classic Metric Bottleneck Bandwidth & Cumulative Delay",
+      "question": "In an EIGRP classic metric topology with default K values ($K_1=1, K_3=1, K_2=K_4=K_5=0$), a route traverses three links: Link 1 (10 GigabitEthernet, delay $10\ \mu\text{s}$), Link 2 (T1 at 1544 kbps, delay $20,000\ \mu\text{s}$), and Link 3 (FastEthernet at 100,000 kbps, delay $100\ \mu\text{s}$). Compute the exact integer EIGRP classic metric for this path."
+    },
+    {
+      "id": "CCNP-041",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Missing BGP Path Attributes for Deterministic Best-Path Tiebreak",
+      "question": "Router R5 receives two valid external BGP (eBGP) paths for `203.0.113.0/24` from two different neighboring autonomous systems: Path A (`AS_Path: 65001 65010`) and Path B (`AS_Path: 65002 65020`). Both paths have identical Weight (0), Local Preference (100), Origin (IGP), and MED (0). Without knowing the BGP Router IDs, peer IP addresses, or `bgp bestpath as-path ignore` configuration on R5, determine which path R5 selects as best (`*>`)."
+    },
+    {
+      "id": "CCNP-042",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Missing K-Values & Interface Bandwidths for EIGRP Wide Metric",
+      "question": "Calculate the exact EIGRP Wide Metric composite path value for a route traversing `TenGigabitEthernet0/1/0` and `FortyGigabitEthernet0/2/0` on an IOS XE router running EIGRP Named Mode, without knowing the configured K1–K6 weights, `metric rib-scale` value, or interface bandwidth/delay overrides."
+    },
+    {
+      "id": "CCNP-043",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Contradictory / Impossible Loop Guard + PortFast Configuration Behavior",
+      "question": "An engineer configures both `spanning-tree portfast` and `spanning-tree guard loop` on access interface `Gi1/0/10` connected to a single PC workstation, expecting the port to transition immediately to Forwarding while simultaneously acting as an STP Alternate/Root port that enters `*LOOP_Inc` if no BPDUs are received from the PC. Explain why this operational expectation is mutually contradictory."
+    },
+    {
+      "id": "CCNP-044",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Missing CEF Adjacency / ARP Entry for Hardware Rewrite",
+      "question": "On an IOS XE router, `show ip route 10.99.99.0` confirms a valid OSPF route via `10.12.1.2` out `GigabitEthernet0/1`. However, `10.12.1.2` has never responded to ARP requests and no static ARP entry exists. Provide the exact Layer 2 destination MAC address currently stored in the CEF Adjacency Information Base (AIB) rewrite string for `10.99.99.0/24`."
+    },
+    {
+      "id": "CCNP-045",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Missing Frequency / Distance Parameters for Exact FSPL Calculation",
+      "question": "A wireless engineer installs an access point transmitting at `17 dBm` into a `5 dBi` antenna with `1 dB` cable loss. Without knowing the operating RF frequency band (2.4 GHz vs. 5 GHz vs. 6 GHz), receiver distance, or receive antenna gain, calculate the exact Received Signal Strength Indicator (RSSI) in dBm at the client laptop."
+    },
+    {
+      "id": "CCNP-046",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Missing Flow Record Key/Non-Key Fields for NetFlow Cache Size",
+      "question": "Flexible NetFlow monitor `FLOW-MON-1` has a configured cache size of `4096` entries, active timeout of `60` seconds, and inactive timeout of `15` seconds on `GigabitEthernet0/0`. Given an aggregate ingress packet rate of 10,000 packets per second, compute the exact number of `Current entries` in `show flow monitor FLOW-MON-1 cache` after 30 seconds without knowing the flow record's match key fields or unique 5-tuple distribution."
+    },
+    {
+      "id": "CCNP-047",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Missing MST Region Revision Number / Instance Mapping",
+      "question": "Two Catalyst switches (SW1 and SW2) are configured with identical MST region name `CORP-MST` and identical VLAN-to-instance mappings (`Instance 1: VLANs 10, 20`), but SW1 has `revision 1` and SW2 has `revision 2`. Determine the operational state of MST Instance 1 across the trunk link connecting SW1 and SW2 as a single unified MST region."
+    },
+    {
+      "id": "CCNP-048",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Missing SGT Policy Matrix Rules for TrustSec Enforcement",
+      "question": "In a Cisco TrustSec domain, traffic from source SGT `100` (Employees) arrives at an enforcement switch destined to destination SGT `200` (Finance-Servers). Without access to the Cisco ISE Security Group ACL (SGACL) / TrustSec Matrix cell policy for `(SGT 100 -> SGT 200)`, determine whether the switch permits or drops TCP port 443 traffic."
+    },
+    {
+      "id": "CCNP-049",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Missing NAT Overload Pool / Interface IP for Dynamic PAT Translation",
+      "question": "Inside host `192.168.10.55` initiates an HTTPS session (`TCP port 51234 -> 443`) through an IOS XE router configured with `ip nat inside source list 1 interface GigabitEthernet0/0 overload`. Determine the exact translated inside global IPv4 address and source TCP port without knowing the IPv4 address assigned to `GigabitEthernet0/0` or existing NAT translation table collisions."
+    },
+    {
+      "id": "CCNP-050",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "topic": "Missing YANG Schema / Candidate Datastore Lock State in NETCONF",
+      "question": "A Python automation script sends a NETCONF `<edit-config>` RPC targeting the `<candidate/>` datastore on an IOS XE router to modify a custom vendor YANG leaf, followed by `<commit/>`. Without knowing whether another NETCONF session currently holds a `<lock/>` on `<candidate/>` or whether the leaf violates a YANG `must` constraint, determine whether `<commit/>` returns `<ok/>` or `<rpc-error>`."
+    }
+  ]
+}

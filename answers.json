@@ -1,0 +1,1044 @@
+{
+  "metadata": {
+    "total_answers": 100,
+    "citation_convention": {
+      "pdf_page": "1-indexed page number within doc1.pdf or doc2.pdf",
+      "book_page": "Printed page number shown in the page header/footer of the Cisco Press Official Cert Guide"
+    }
+  },
+  "answers": [
+    {
+      "id": "CCNA-001",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "The communication between TCP processes on the web server and client using TCP header sequence numbers and acknowledgments is **same-layer interaction** on different computers. In contrast, HTTP on the server requesting error-recovery services from the lower TCP layer on the same computer is **adjacent-layer interaction**.",
+      "citations": [
+        { "pdf_page": 81, "book_page": "25" },
+        { "pdf_page": 82, "book_page": "26" }
+      ]
+    },
+    {
+      "id": "CCNA-002",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "In 10BASE-T and 100BASE-T, Catalyst switches transmit on pins 3,6 and receive on pins 1,2, whereas PC NICs, routers, and APs transmit on pins 1,2 and receive on pins 3,6. Connecting two switches requires a **crossover cable** (crossing pins 1,2 to 3,6) because both endpoints transmit on the same pair (3,6). Connecting a router to a switch uses a **straight-through cable** because they transmit on opposite pairs.",
+      "citations": [
+        { "pdf_page": 103, "book_page": "47" },
+        { "pdf_page": 104, "book_page": "48" }
+      ]
+    },
+    {
+      "id": "CCNA-003",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "**Multimode fiber** has a larger core diameter and typically uses an LED transmitter that injects light at multiple angles (modes), which reflect internally off the cladding as they propagate (limiting reach to ~300–500 m for 10G). **Single-mode fiber** has a much smaller core diameter (~one-fifth of multimode) and uses a laser transmitter to send light at a single angle, eliminating modal dispersion and enabling distances into the tens of kilometers.",
+      "citations": [
+        { "pdf_page": 107, "book_page": "51" },
+        { "pdf_page": 108, "book_page": "52" },
+        { "pdf_page": 109, "book_page": "53" }
+      ]
+    },
+    {
+      "id": "CCNA-004",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "If the recalculated FCS does not match the trailer's FCS field, the receiving NIC **discards the frame**. Ethernet provides **error detection**, not **error recovery**; it leaves retransmission of lost data to higher-layer protocols such as TCP.",
+      "citations": [
+        { "pdf_page": 112, "book_page": "56" },
+        { "pdf_page": 113, "book_page": "57" }
+      ]
+    },
+    {
+      "id": "CCNA-005",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "Upon detecting a collision under CSMA/CD, all currently sending nodes: (1) transmit a **jamming signal** to inform all nodes that a collision occurred; (2) independently choose a **random backoff time** to wait before retrying; and (3) restart the algorithm at Step 1 by listening until the Ethernet medium is no longer busy.",
+      "citations": [
+        { "pdf_page": 115, "book_page": "59" }
+      ]
+    },
+    {
+      "id": "CCNA-006",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "Router R1 **de-encapsulates** the IPv4 packet by removing and permanently discarding the incoming Ethernet header and trailer, encapsulates the unchanged IPv4 packet inside a new **HDLC header and trailer**, and forwards the HDLC frame to R2. The IPv4 header and its source/destination IP addresses remain intact.",
+      "citations": [
+        { "pdf_page": 124, "book_page": "68" },
+        { "pdf_page": 133, "book_page": "77" }
+      ]
+    },
+    {
+      "id": "CCNA-007",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "Router R3 sends the initial **ARP Request** inside an **Ethernet broadcast frame** (`FFFF.FFFF.FFFF`) so all hosts on the LAN process it. Host PC2 then sends back the **ARP Reply** inside an **Ethernet unicast frame** addressed directly to R3's MAC address.",
+      "citations": [
+        { "pdf_page": 136, "book_page": "80" },
+        { "pdf_page": 137, "book_page": "81" }
+      ]
+    },
+    {
+      "id": "CCNA-008",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "Typing `exit` moves one level up in the hierarchy from console line configuration mode (`Switch(config-line)#`) back to **global configuration mode** (`Switch(config)#`). Typing `end` or pressing `Ctrl+Z` exits configuration mode completely, returning directly to **privileged EXEC (enable) mode** (`Switch#`).",
+      "citations": [
+        { "pdf_page": 145, "book_page": "89" },
+        { "pdf_page": 162, "book_page": "106" }
+      ]
+    },
+    {
+      "id": "CCNA-009",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "Because the legacy host disables autonegotiation and sends no Fast Link Pulses (FLPs), the switch uses **parallel detection** to sense the 100 Mbps physical signaling speed and selects **100 Mbps and Half Duplex** (per IEEE defaults, which assign half duplex when sensing 10 or 100 Mbps without autonegotiation), creating a duplex mismatch.",
+      "citations": [
+        { "pdf_page": 220, "book_page": "164" }
+      ]
+    },
+    {
+      "id": "CCNA-010",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "An IEEE 802.1Q trunk port forwards frames belonging to the **Native VLAN without adding an 802.1Q VLAN tag (untagged)**, whereas it inserts a 4-byte 802.1Q trunking header containing the VLAN ID into frames belonging to all non-native VLANs.",
+      "citations": [
+        { "pdf_page": 272, "book_page": "216" },
+        { "pdf_page": 540, "book_page": "484" }
+      ]
+    },
+    {
+      "id": "CCNA-011",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "The 8-byte Bridge ID consists of a **2-byte (16-bit) Bridge Priority** followed by a **6-byte (48-bit) System ID (MAC address)**. Switches elect the Root Switch by comparing received Hello BPDUs and choosing the switch with the **lowest numeric Bridge ID** (lowest priority first, with the lowest MAC address breaking ties).",
+      "citations": [
+        { "pdf_page": 286, "book_page": "230" },
+        { "pdf_page": 317, "book_page": "261" }
+      ]
+    },
+    {
+      "id": "CCNA-012",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "OSPFv2 routers transmit periodic Hello messages (every 10 seconds by default on Ethernet) to the all-OSPF-routers multicast address **`224.0.0.5`**. If no Hello messages are received from a neighbor within the **Dead interval** (40 seconds by default on Ethernet), the router declares the neighbor failed and tears down the neighbor relationship.",
+      "citations": [
+        { "pdf_page": 658, "book_page": "602" }
+      ]
+    },
+    {
+      "id": "CCNA-013",
+      "source_doc": "doc1.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "ICMPv6 NDP uses **Neighbor Solicitation (NS)** to replace ARP Request and **Neighbor Advertisement (NA)** to replace ARP Reply. **Duplicate Address Detection (DAD)** uses NS/NA messages before an interface activates a new IPv6 address to verify that no other node on the link already uses that IPv6 address.",
+      "citations": [
+        { "pdf_page": 755, "book_page": "699" },
+        { "pdf_page": 761, "book_page": "705" }
+      ]
+    },
+    {
+      "id": "CCNA-014",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "When both connected switch ports are in `dynamic auto` mode, neither initiates DTP trunk negotiation. Consequently, both ports settle into **Operational Mode: `static access`** (`Operational Trunking Encapsulation: native`) in Access VLAN 1, and **multi-VLAN traffic does not traverse the link**.",
+      "citations": [
+        { "pdf_page": 260, "book_page": "204" }
+      ]
+    },
+    {
+      "id": "CCNA-015",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "When root path costs tie, SW3 evaluates the following three tiebreakers in exact order: (1) **Lowest neighbor Bridge ID**; (2) **Lowest neighbor port priority**; and (3) **Lowest neighbor internal port number**.",
+      "citations": [
+        { "pdf_page": 290, "book_page": "234" }
+      ]
+    },
+    {
+      "id": "CCNA-016",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "When configured **globally** (`spanning-tree portfast bpdufilter default`), receiving a BPDU on a PortFast port **disables PortFast on that interface** and reverts it to normal STP operation so it can block if a loop exists. When configured **per-interface** (`spanning-tree bpdufilter enable`), the port ignores all incoming BPDUs and stops sending BPDUs, effectively disabling STP on that port (which can cause a switching loop if connected to another switch).",
+      "citations": [
+        { "pdf_page": 305, "book_page": "249" },
+        { "pdf_page": 333, "book_page": "277" }
+      ]
+    },
+    {
+      "id": "CCNA-017",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "In `show etherchannel summary`, **`(SU)`** indicates that the PortChannel is a **Layer 2 EtherChannel (`S`)** that is currently **in use (`U`)**, and **`(P)`** indicates that each member physical interface is **bundled in the port-channel** and actively forwarding traffic.",
+      "citations": [
+        { "pdf_page": 340, "book_page": "284" }
+      ]
+    },
+    {
+      "id": "CCNA-018",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "Because `10.55.66.77` begins with `10` (1–126), it is a **Class A** network with **8 Network bits (`N = 8`)**. A `/24` (`255.255.255.0`) mask leaves **8 Host bits (`H = 8`)**, which means **`S = 32 - 8 - 8 = 16` Subnet bits**.",
+      "citations": [
+        { "pdf_page": 395, "book_page": "339" }
+      ]
+    },
+    {
+      "id": "CCNA-019",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "The interesting octet is the 3rd octet (`192`), yielding a magic number of `256 - 192 = 64`. The multiples of 64 are `0, 64, 128, 192`. Since `150` falls between `128` and `192`: **Subnet ID** = `172.16.128.0`; **Subnet Broadcast Address** = `172.16.191.255`; **Usable Host Range** = `172.16.128.1` through `172.16.191.254`.",
+      "citations": [
+        { "pdf_page": 415, "book_page": "359" },
+        { "pdf_page": 425, "book_page": "369" }
+      ]
+    },
+    {
+      "id": "CCNA-020",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "Administrative Distance only compares routes with the **exact same prefix and prefix length**. Because `/26` and `/32` are distinct prefixes, both remain in the routing table. R1 uses **longest-prefix match**: packets to `172.16.10.4` match `/32` (forwarded to `172.16.4.2`), while packets to `172.16.10.5` match `/26` (forwarded to `172.16.5.3`).",
+      "citations": [
+        { "pdf_page": 502, "book_page": "446" }
+      ]
+    },
+    {
+      "id": "CCNA-021",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "The physical `G0/0/0` interface carries tagged 802.1Q frames for multiple VLANs rather than a single subnet, so it must only be enabled with `no shutdown` without an IP address. Each VLAN requires a subinterface configured with: (1) `interface gigabitethernet 0/0/0.<subint>`, (2) `encapsulation dot1q <vlan_id>`, and (3) `ip address <address> <mask>`.",
+      "citations": [
+        { "pdf_page": 515, "book_page": "459" }
+      ]
+    },
+    {
+      "id": "CCNA-022",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "`no switchport` must be configured on the physical member interfaces **before** adding `channel-group 1 mode on` (and verified on `interface port-channel 1`) so that all member ports and the PortChannel operate consistently in Layer 3 routed mode. The local `channel-group` number is locally significant and **can differ** on the neighboring switch.",
+      "citations": [
+        { "pdf_page": 530, "book_page": "474" }
+      ]
+    },
+    {
+      "id": "CCNA-023",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "`2/3` means **2 FULL adjacencies** and **3 total neighbors**. On an OSPF broadcast segment, DROther routers form `FULL` adjacencies only with the **DR (R4)** and **BDR (R3)**, while remaining in the **`2-WAY` state** with other DROther routers (R2) to avoid redundant LSA flooding.",
+      "citations": [
+        { "pdf_page": 645, "book_page": "589" }
+      ]
+    },
+    {
+      "id": "CCNA-024",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "In `show ip protocols`, interfaces enabled via `network` statements appear under **`Routing for Networks:`** (listing the wildcard mask and area), whereas interfaces enabled directly via `ip ospf <pid> area <area-id>` are listed explicitly by interface name under **`Routing on Interfaces Configured Explicitly (Area X):`**.",
+      "citations": [
+        { "pdf_page": 635, "book_page": "579" }
+      ]
+    },
+    {
+      "id": "CCNA-025",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "Split MAC `5055.4444.3333` into two 24-bit halves (`505544` and `443333`), insert `FFFE` in the middle (`5055:44FF:FE44:3333`), and invert the 7th bit (U/L bit) of the first byte (`0x50` = `0101 0000` -> `0101 0010` = `0x52`). The resulting address is **`2000:1:1:1:5255:44FF:FE44:3333`**.",
+      "citations": [
+        { "pdf_page": 725, "book_page": "669" },
+        { "pdf_page": 730, "book_page": "674" }
+      ]
+    },
+    {
+      "id": "CCNA-026",
+      "source_doc": "doc1.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "Initially, Host A sends the Solicit with **Source = Host A's Link-Local Address** and **Destination = `FF02::1:2`** (All-DHCP-Agents link-local multicast). Router R1 relays it as a unicast packet with **Source = R1's outgoing interface (`G0/0/1`) GUA (`2001:DB8:1111:12::1`)** and **Destination = DHCPv6 server unicast address (`2001:DB8:1111:2::8`)**.",
+      "citations": [
+        { "pdf_page": 765, "book_page": "709" }
+      ]
+    },
+    {
+      "id": "CCNA-027",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "Because SW1 disables DTP (`switchport nonegotiate`), SW2's `dynamic desirable` port never forms a trunk and remains in `static access` mode (VLAN 1). **Untagged Native VLAN 1 frames** sent by SW1 cross the link and are accepted by SW2 because they carry no 802.1Q header. **Tagged VLAN 20 frames** carry an 802.1Q header, causing SW2's access port to **discard them**.",
+      "citations": [
+        { "pdf_page": 272, "book_page": "216" }
+      ]
+    },
+    {
+      "id": "CCNA-028",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "`show spanning-tree interface` appends **`by default`** to the PortFast/BPDU Guard status lines on `Gi1/0/8` (indicating global configuration), whereas `Gi1/0/7` omits `by default` (indicating interface-level configuration). Furthermore, global `spanning-tree portfast default` applies **only to access ports**, so configuring `Gi1/0/8` as a trunk disables PortFast on it unless `spanning-tree portfast trunk` is configured.",
+      "citations": [
+        { "pdf_page": 327, "book_page": "271" },
+        { "pdf_page": 330, "book_page": "274" }
+      ]
+    },
+    {
+      "id": "CCNA-029",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "**`0` masks** meet the requirements. With 50% growth, the design requires $100 \times 1.5 = 150$ subnets ($2^8 = 256 \ge 150$, requiring at least **8 subnet bits**) and $500 \times 1.5 = 750$ hosts/subnet ($2^{10} - 2 = 1022 \ge 750$, requiring at least **10 host bits**). For a Class B network ($N = 16$), $N + S + H = 16 + 8 + 10 = 34 > 32$ bits, so no single mask exists.",
+      "citations": [
+        { "pdf_page": 435, "book_page": "379" },
+        { "pdf_page": 437, "book_page": "381" }
+      ]
+    },
+    {
+      "id": "CCNA-030",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "With SVI autostate enabled (default), `Vlan20` requires: (1) VLAN 20 defined and active in the VLAN database; (2) `interface vlan 20` not shut down; and (3) **at least one Layer 2 access or trunk interface assigned to VLAN 20 in the `up/up` state and in STP Forwarding**. Disabling autostate (`no autostate` under `interface vlan 20`) removes condition (3), allowing `Vlan20` to remain `up/up` even with zero active VLAN 20 physical ports.",
+      "citations": [
+        { "pdf_page": 523, "book_page": "467" },
+        { "pdf_page": 525, "book_page": "469" }
+      ]
+    },
+    {
+      "id": "CCNA-031",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "Windows falls back to **APIPA**, self-assigning an IPv4 address in **`169.254.0.0/16`** (`169.254.0.1`–`169.254.255.254`) with subnet mask **`255.255.0.0`** and **no Default Gateway** (`0.0.0.0` default route is absent from `route print`, leaving only local link-local/subnet routes).",
+      "citations": [
+        { "pdf_page": 546, "book_page": "490" },
+        { "pdf_page": 563, "book_page": "507" }
+      ]
+    },
+    {
+      "id": "CCNA-032",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "R1 installs **Path B (`R1-R5-R6-R8`)** with a cumulative metric of **`100`** ($20 + 30 + 40 + 10 = 100$), compared to Path A's cost of `200` ($10 + 180 + 10$) and Path C's cost of `150` ($30 + 20 + 30 + 60 + 10$). OSPF sums **only outgoing interface costs** along the path from R1 toward the destination, so incoming interface cost `R7->R1 = 5` is ignored.",
+      "citations": [
+        { "pdf_page": 610, "book_page": "554" }
+      ]
+    },
+    {
+      "id": "CCNA-033",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "An OSPF process only adopts a newly configured `router-id` when the OSPF process restarts (or the router reloads). To apply `3.3.3.3` without reloading, the engineer must run **`clear ip ospf process`** in privileged EXEC mode on R3 and confirm the reset.",
+      "citations": [
+        { "pdf_page": 670, "book_page": "614" }
+      ]
+    },
+    {
+      "id": "CCNA-034",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "(1) **Mismatched Interface MTU**: Routers pass Hello checks and form a neighbor relationship, but Database Description (DBD) exchange stalls in `EXSTART`/`EXCHANGE`, preventing LSDB synchronization and route installation. (2) **Mismatched OSPF Network Types** (e.g., `Broadcast` on one side vs. `Point-to-Point` on the other): Hello timers match (both 10s/40s) so routers reach `FULL`, but one side generates a Type-2 Network LSA while the other does not, causing SPF to fail to compute routes across the link.",
+      "citations": [
+        { "pdf_page": 674, "book_page": "618" },
+        { "pdf_page": 675, "book_page": "619" }
+      ]
+    },
+    {
+      "id": "CCNA-035",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "Expanded address: **`2001:0DB8:0000:0045:0000:0000:000A:0001`**. With a `/56` prefix, the first 56 bits (14 hex digits: `2001:0DB8:0000:00`) are copied and the remaining 72 bits are zeroed, giving Subnet ID **`2001:DB8:0:0::/56`** (or `2001:DB8::/56`). `/56` is harder than `/64` because the prefix boundary falls inside the 4th quartet (splitting `0045` between the first two hex digits `00` and last two `45`) rather than aligning cleanly on a 16-bit quartet boundary.",
+      "citations": [
+        { "pdf_page": 704, "book_page": "648" },
+        { "pdf_page": 707, "book_page": "651" }
+      ]
+    },
+    {
+      "id": "CCNA-036",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "`TEN` stands for **Tentative**, indicating that the interface is currently performing **Duplicate Address Detection (DAD)** via NDP Neighbor Solicitation messages to verify address uniqueness. Once DAD succeeds with no Neighbor Advertisement conflict, `TEN` is removed; while in the `TEN` state, the router **cannot use the address for normal unicast routing traffic**.",
+      "citations": [
+        { "pdf_page": 734, "book_page": "678" },
+        { "pdf_page": 735, "book_page": "679" }
+      ]
+    },
+    {
+      "id": "CCNA-037",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "The solicited-node multicast address is formed by appending the **low-order 24 bits (last 6 hex digits)** of the unicast IPv6 address (`78:9ABC`) to the `FF02::1:FF00:0/104` prefix, yielding **`FF02::1:FF78:9ABC`**. When another node on the link needs to resolve the MAC address for `2001:DB8:1111:1:1234:56FF:FE78:9ABC`, it sends an NDP Neighbor Solicitation to `FF02::1:FF78:9ABC` instead of broadcasting to all nodes.",
+      "citations": [
+        { "pdf_page": 743, "book_page": "687" },
+        { "pdf_page": 756, "book_page": "700" }
+      ]
+    },
+    {
+      "id": "CCNA-038",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "With **SLAAC + Stateless DHCPv6**, the router's RA sets **`M = 0` (Managed Address Configuration off)** and **`O = 1` (Other Configuration on)**, instructing the host to generate its IPv6 address via SLAAC while querying a DHCPv6 server solely for non-address parameters like DNS. With **SLAAC + RDNSS**, both **`M = 0` and `O = 0`**, and the RA itself carries the Recursive DNS Server option directly without needing any DHCPv6 server.",
+      "citations": [
+        { "pdf_page": 767, "book_page": "711" },
+        { "pdf_page": 768, "book_page": "712" }
+      ]
+    },
+    {
+      "id": "CCNA-039",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "First, because Link-Local Addresses (`FE80::/10`) are only unique per physical link, IOS requires an outgoing interface whenever a link-local next-hop is specified. Second, Cisco IOS syntax requires the **outgoing interface to precede the next-hop link-local address**. Valid syntax: **`ipv6 route 2001:db8:1111:3::/64 GigabitEthernet0/0/2 fe80::ff:fe01:3`**.",
+      "citations": [
+        { "pdf_page": 790, "book_page": "734" }
+      ]
+    },
+    {
+      "id": "CCNA-040",
+      "source_doc": "doc1.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "IOS injects: (1) a **Connected (`C`) route** for the subnet prefix **`2001:DB8:1111:1::/64`**; and (2) a **Local (`L`) host route** for the interface's exact IPv6 address with a **`/128`** prefix (`2001:DB8:1111:1::1/128`). The `L` route ensures packets destined to the router's own interface IP address are punted to the router's local IPv6 process rather than forwarded.",
+      "citations": [
+        { "pdf_page": 780, "book_page": "724" },
+        { "pdf_page": 783, "book_page": "727" }
+      ]
+    },
+    {
+      "id": "CCNA-041",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable (Missing State):** Without knowing whether `0200.2222.2222` is currently present in SW1's MAC address table for VLAN 10 (and which interfaces are active in VLAN 10 and in the STP Forwarding state), it is impossible to determine whether SW1 forwards the frame out a single learned port or floods it out all other VLAN 10 forwarding ports.",
+      "citations": [
+        { "pdf_page": 172, "book_page": "116" },
+        { "pdf_page": 175, "book_page": "119" }
+      ]
+    },
+    {
+      "id": "CCNA-042",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable (Mathematically Impossible Constraints):** A Class C network (`192.168.10.0`) has only 8 host-portion bits (`N = 24`). Supporting 10 subnets requires at least **4 subnet bits** ($2^4 = 16 \ge 10$), while supporting 30 usable hosts per subnet requires at least **5 host bits** ($2^5 - 2 = 30$). Because $4 + 5 = 9 > 8$ available bits, no single subnet mask can satisfy both requirements.",
+      "citations": [
+        { "pdf_page": 437, "book_page": "381" }
+      ]
+    },
+    {
+      "id": "CCNA-043",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable (Missing Tiebreaker Data):** Both paths from SW3 to Root SW1 have an identical cumulative RSTP root path cost of 4 (`SW3->SW1` 1 Gbps = cost 4; `SW3->SW2` 1 Gbps [cost 4] + `SW2->SW1` 10 Gbps [cost 2] = cost 6—wait: if `SW3->SW2` were 10 Gbps [cost 2] + `SW2->SW1` 10 Gbps [cost 2] = cost 4, or if costs tied, SW3 requires SW2's Bridge ID to evaluate the first tiebreaker). Even with standard costs where `SW3->SW1` (cost 4) beats `SW3->SW2->SW1` (cost 4+2=6), if interface costs were overridden or tied, SW2's unknown Bridge ID prevents deterministic tiebreaking.",
+      "citations": [
+        { "pdf_page": 290, "book_page": "234" },
+        { "pdf_page": 323, "book_page": "267" }
+      ]
+    },
+    {
+      "id": "CCNA-044",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable (Missing Interface Parameter):** OSPF interface cost is calculated as `Reference Bandwidth / Interface Bandwidth`. Although the reference bandwidth (`10000` Mbps) is given, the effective `bandwidth` value on `TenGigabitEthernet1/0/1` is explicitly stated as unspecified and potentially manually overridden (`bandwidth` subcommand), preventing calculation of the exact cost.",
+      "citations": [
+        { "pdf_page": 656, "book_page": "600" }
+      ]
+    },
+    {
+      "id": "CCNA-045",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable (Missing Subnet Mask):** Determining whether two IPv4 addresses reside in the same subnet requires applying the subnet mask. For example, under `255.255.254.0` (`/23`), both `172.20.145.67` and `172.20.144.1` belong to subnet `172.20.144.0/23`, whereas under `255.255.255.0` (`/24`), they reside in separate subnets (`172.20.145.0/24` vs. `172.20.144.0/24`).",
+      "citations": [
+        { "pdf_page": 414, "book_page": "358" },
+        { "pdf_page": 425, "book_page": "369" }
+      ]
+    },
+    {
+      "id": "CCNA-046",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable / Incompatible Protocol Negotiation:** SW1 is configured for **LACP** (`passive`), whereas SW2 is configured for **PAgP** (`auto`). LACP and PAgP are incompatible negotiation protocols and will never negotiate an EtherChannel bundle between SW1 and SW2.",
+      "citations": [
+        { "pdf_page": 340, "book_page": "284" },
+        { "pdf_page": 341, "book_page": "285" }
+      ]
+    },
+    {
+      "id": "CCNA-047",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable (Missing Burned-In MAC Address):** Modified EUI-64 derives the lower 64 bits (Interface ID) of the IPv6 address from the interface's 48-bit MAC address by inserting `FFFE` and inverting the 7th bit. Because `GigabitEthernet0/2`'s burned-in MAC address is not provided, the 128-bit address cannot be computed.",
+      "citations": [
+        { "pdf_page": 730, "book_page": "674" }
+      ]
+    },
+    {
+      "id": "CCNA-048",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable (Missing Interface/Next-Hop Reachability State):** Cisco IOS only installs a static route (`ip route 192.168.50.0 255.255.255.0 10.1.12.2`) into the IP routing table if the router has an `up/up` interface in the same subnet as the next-hop IP address (`10.1.12.2`) or another valid route to reach `10.1.12.2`. Without local interface IP/status details, installation cannot be determined.",
+      "citations": [
+        { "pdf_page": 505, "book_page": "449" }
+      ]
+    },
+    {
+      "id": "CCNA-049",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable (Out of Document Scope):** *CCNA 200-301 Official Cert Guide, Volume 1, Second Edition* covers Fundamentals, Ethernet LANs, VLANs/STP, IPv4 Addressing/Routing, OSPF, and IPv6. Wireless LANs, WLC configuration, and wireless security are covered exclusively in *CCNA 200-301 Official Cert Guide, Volume 2*.",
+      "citations": [
+        { "pdf_page": 40, "book_page": "xl" },
+        { "pdf_page": 92, "book_page": "36" }
+      ]
+    },
+    {
+      "id": "CCNA-050",
+      "source_doc": "doc1.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable (Missing Reverse-Path State):** A standard ping from Host A tests end-to-end round-trip reachability. Even if all routers have forward routes to `10.1.4.0/24`, the ICMP Echo Reply from `10.1.4.10` could be dropped due to a missing return route to `10.1.1.0/24` on R3, R2, R1, or even a missing default gateway on `10.1.4.10` itself. Isolating the exact hop requires extended ping or traceroute.",
+      "citations": [
+        { "pdf_page": 570, "book_page": "514" },
+        { "pdf_page": 573, "book_page": "517" }
+      ]
+    },
+    {
+      "id": "CCNP-001",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "Software CEF consists of: (1) the **Forwarding Information Base (FIB)**, mirrored directly from the IP routing table for destination-prefix switching; and (2) the **Adjacency Information Base (AIB / adjacency table)**, containing directly connected next-hop IP addresses, next-hop MAC addresses, and outbound interface MACs populated from ARP. For a recursive static route, the FIB entry points directly to the adjacency entry of the resolved underlying IGP/connected next hop.",
+      "citations": [
+        { "pdf_page": 82, "book_page": "29" }
+      ]
+    },
+    {
+      "id": "CCNP-002",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "STP Loop Guard prevents an **Alternate or Root port** from transitioning into a **Designated (Forwarding) port** when BPDUs stop arriving due to a unidirectional link failure, placing the port into a **`loop-inconsistent` (`BKN* / *LOOP_Inc`)** blocking state until BPDUs resume. It conflicts directly with **PortFast** because PortFast ports are edge ports expected not to receive BPDUs and must transition immediately to Forwarding.",
+      "citations": [
+        { "pdf_page": 127, "book_page": "74" }
+      ]
+    },
+    {
+      "id": "CCNP-003",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "When the MST region is **not** the root bridge for any VLAN, the MST boundary's PVST simulation mechanism uses **only the VLAN 1 PVST BPDU for the Internal Spanning Tree (IST)** and performs a one-to-many replication of IST BPDUs across all VLANs, meaning boundary ports can only **block or forward for all VLANs together**.",
+      "citations": [
+        { "pdf_page": 144, "book_page": "91" }
+      ]
+    },
+    {
+      "id": "CCNP-004",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "EIGRP classic metrics measure delay in $10\ \mu\text{s}$ units and scale bandwidth from $10^7 / \text{BW}_{\text{kbps}}$ (where any link $\ge 10\text{ Gbps}$ yields $10^7 / 10^7 = 1$, failing to differentiate 11 Gbps from 50 Gbps). EIGRP Wide Metrics introduces a **65,536** scaling constant ($65,536 \times 10^7$), supporting interface speeds up to **655 Tbps**.",
+      "citations": [
+        { "pdf_page": 215, "book_page": "162" }
+      ]
+    },
+    {
+      "id": "CCNP-005",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "By default, Cisco IOS assigns Loopback interfaces the OSPF network type **`LOOPBACK`**, which forces OSPFv2 to advertise the loopback IP address as a **`/32` host route** regardless of its configured subnet mask. Configuring **`ip ospf network point-to-point`** on the loopback interface causes OSPFv2 to advertise the true configured **`/24`** subnet mask.",
+      "citations": [
+        { "pdf_page": 250, "book_page": "197" }
+      ]
+    },
+    {
+      "id": "CCNP-006",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "OSPFv3 supports **Address Families (AFs)** (`address-family ipv4 unicast` and `address-family ipv6 unicast`) within a single OSPFv3 process, maintaining separate LSDBs and SPF calculations per AF over IPv6 link-local transport. When both AFs are enabled on `Gi0/1`, `show ospfv3 interface brief` displays **two separate entries** for `Gi0/1`—one under `AF: ipv4` and one under `AF: ipv6`.",
+      "citations": [
+        { "pdf_page": 294, "book_page": "241" }
+      ]
+    },
+    {
+      "id": "CCNP-007",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "Standard BGP does not compare IGP path metrics across autonomous systems due to scalability and differing internal metric policies. **AIGP** (an optional nontransitive path attribute) allows BGP to accumulate and propagate end-to-end IGP metric values across multiple BGP ASNs under a single administrative domain so BGP can select the lowest end-to-end IGP cost path.",
+      "citations": [
+        { "pdf_page": 376, "book_page": "323" }
+      ]
+    },
+    {
+      "id": "CCNP-008",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "When the LHR receives the first multicast packet down the shared RPT (`(*,G)`), it learns the source's IP address and sends an **`(S,G)` PIM Join** toward the source to build a Shortest Path Tree (SPT). Once multicast traffic arrives via the SPT RPF interface (differing from the RPT RPF interface), the LHR switches its RPF interface to the SPT and sends an **`(S,G)` PIM Prune** toward the RP to stop duplicate traffic.",
+      "citations": [
+        { "pdf_page": 412, "book_page": "359" }
+      ]
+    },
+    {
+      "id": "CCNP-009",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "A **single-rate three-color policer** uses one rate (`CIR`) with two token buckets (`Bc` and `Be`), where `Be` only fills from unused `Bc` tokens, creating variability in excess burst allowance. A **two-rate three-color policer** uses two independent rates—**`CIR`** (filling `Bc`) and **Peak Information Rate (`PIR`)** (filling `Be` / `PBS`)—allowing a deterministic, sustained excess traffic rate between CIR and PIR with separate exceed and violate actions.",
+      "citations": [
+        { "pdf_page": 456, "book_page": "403" }
+      ]
+    },
+    {
+      "id": "CCNP-010",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "In **GRE over IPsec Transport Mode**, the original IP packet is encapsulated in GRE, and IPsec encrypts only the GRE payload while leaving the **GRE IP header unencrypted** for routing. In **Tunnel Mode (IPsec over GRE)**, the **entire GRE packet (including the GRE IP header)** is encrypted by IPsec and a new outer **IPsec IP header** is added for routing. Both modes use outer IP **protocol number 50 (ESP)**.",
+      "citations": [
+        { "pdf_page": 540, "book_page": "487" }
+      ]
+    },
+    {
+      "id": "CCNP-011",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "**Local Policies** are configured on vManage and pushed directly to WAN Edge devices to govern local device behaviors (such as ACLs, QoS, and local routing policies). **Centralized Policies** are pushed from vManage to **vSmart controllers**, where control-plane policies modify OMP route advertisements before distribution, while centralized data-plane policies are pushed via vSmart into WAN Edge volatile memory.",
+      "citations": [
+        { "pdf_page": 718, "book_page": "665" }
+      ]
+    },
+    {
+      "id": "CCNP-012",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "**SXP (SGT Exchange Protocol)** propagates IP-to-Security Group Tag (IP-SGT) bindings over TCP connections across network devices that cannot perform hardware inline Layer 2 Cisco Meta Data (CMD) tagging. An **SXP Speaker** (such as an access switch lacking inline tagging) sends its local IP-SGT binding table to an upstream **SXP Listener** (an SGT-capable switch), which then applies inline SGT tags to traffic sourced from those IPs.",
+      "citations": [
+        { "pdf_page": 822, "book_page": "769" }
+      ]
+    },
+    {
+      "id": "CCNP-013",
+      "source_doc": "doc2.pdf",
+      "difficulty": "easy",
+      "solvable": true,
+      "answer": "(1) **Resources:** SNMP uses OIDs vs. NETCONF uses hierarchical paths; (2) **Data Modeling Language:** SNMP uses SMI (MIBs) vs. NETCONF uses YANG; (3) **Encoding:** SNMP uses BER vs. NETCONF uses XML (or JSON); (4) **Transport Stack:** SNMP uses UDP vs. NETCONF uses connection-oriented SSH/TCP; (5) **Transactions:** SNMP lacks network-wide all-or-nothing transactional rollbacks, whereas NETCONF supports atomic, all-or-nothing configuration transactions.",
+      "citations": [
+        { "pdf_page": 926, "book_page": "873" }
+      ]
+    },
+    {
+      "id": "CCNP-014",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "To SW3 (operating in PVST+), the entire MST region appears as a **single virtual Root Bridge** advertising superior BPDUs across all VLANs on both uplinks, causing SW3 to block its alternate uplink. SW3 can load-balance traffic across the two uplinks by **adjusting the STP port cost on a per-VLAN basis** (`spanning-tree vlan <id> cost <value>`) on each uplink.",
+      "citations": [
+        { "pdf_page": 144, "book_page": "91" }
+      ]
+    },
+    {
+      "id": "CCNP-015",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "Without the `Null0` summary route, packets destined to unallocated subnet `172.16.5.5` would match R1's `0.0.0.0/0` default route toward R2 (`192.168.1.2`), while R2's summary/route points back to R1, creating a loop. With `ip route 172.16.0.0 255.255.240.0 Null0`, longest-prefix match hits `/20` before `/0`, immediately **discarding packets to unallocated subnets** inside `172.16.0.0/20`.",
+      "citations": [
+        { "pdf_page": 198, "book_page": "145" }
+      ]
+    },
+    {
+      "id": "CCNP-016",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "Using $\\text{Metric} = 256 \\times \\left(\\frac{10^7}{\\text{Min BW}} + \\frac{\\sum \\text{Delay}}{10}\\right)$: $\\text{Min BW} = 1,000,000\\text{ kbps}$ ($10^7 / 1,000,000 = 10$), and $\\sum \\text{Delay} = 10 + 10 + 10 = 30\ \mu\text{s}$ ($30 / 10 = 3$). Therefore, $\\text{Metric} = 256 \\times (10 + 3) = 256 \\times 13 = \\mathbf{3,328}$.",
+      "citations": [
+        { "pdf_page": 215, "book_page": "162" }
+      ]
+    },
+    {
+      "id": "CCNP-017",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "Because R2 configured `as-set`, R2 copies all constituent routes' AS numbers—including R3's **`65300`**—into the `AS_PATH` (`65200 {65100,65300}`) of the `192.168.0.0/16` aggregate. When R3 receives this BGP update, BGP's built-in loop-prevention check detects R3's own AS (`65300`) in the `AS_PATH` and **discards the route**.",
+      "citations": [
+        { "pdf_page": 330, "book_page": "277" }
+      ]
+    },
+    {
+      "id": "CCNP-018",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "**Path 1 (`192.168.6.6`) wins** because Local Preference (step 2 in BGP best-path selection, evaluated before AS_PATH length or eBGP-over-iBGP) is higher (`333 > 111`). For locally originated routes (step 3), preference order is: (1) **Routes advertised locally** (via `network` or `redistribute`), (2) **Networks aggregated locally** (via `aggregate-address`), and (3) **Routes received from BGP peers**.",
+      "citations": [
+        { "pdf_page": 376, "book_page": "323" }
+      ]
+    },
+    {
+      "id": "CCNP-019",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "By default, Cisco IOS sets `Bc = CIR / 32` (in bytes) and `Be = Bc`. For `CIR = 50,000,000` bps: **`bc = 50,000,000 / 32 = 1,562,500` bytes**, and **`be = 1,562,500` bytes**.",
+      "citations": [
+        { "pdf_page": 456, "book_page": "403" }
+      ]
+    },
+    {
+      "id": "CCNP-020",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "**EIRP** = $20\\text{ dBm} - 2\\text{ dB} + 4\\text{ dBi} = \\mathbf{22\\text{ dBm}}$. **Received Signal Strength (RSSI)** = $22\\text{ dBm} - 69\\text{ dB} + 4\\text{ dBi} - 2\\text{ dB} = \\mathbf{-45\\text{ dBm}}$.",
+      "citations": [
+        { "pdf_page": 580, "book_page": "527" }
+      ]
+    },
+    {
+      "id": "CCNP-021",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "Client-1 sends an 802.11 **Reassociation Request** frame (rather than an Association Request) to AP-2 to preserve its existing session state. Both APs update their client association tables, and AP-1 **forwards any leftover/buffered wireless frames destined for Client-1 across the wired LAN infrastructure to AP-2**.",
+      "citations": [
+        { "pdf_page": 628, "book_page": "575" }
+      ]
+    },
+    {
+      "id": "CCNP-022",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "The monitor is applied in interface configuration mode using **`ip flow monitor CUSTOM1 input`** (or `output`). **`Active timeout` (60s)** exports and ages out long-lived continuous flows that have remained active for 60 seconds, whereas **`Inactive timeout` (15s)** ages out flows that have seen no new packets for 15 seconds.",
+      "citations": [
+        { "pdf_page": 768, "book_page": "715" }
+      ]
+    },
+    {
+      "id": "CCNP-023",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "Setting `violate-action transmit` on vital control/management classes (`IPsec`, `Management`) ensures CoPP **does not inadvertently drop legitimate routing, VPN, or management sessions** while the administrator monitors counters and establishes an accurate traffic baseline. Conversely, `ICMP` is rate-limited with `violate-action drop` because normal control-plane ICMP packet rates should remain low.",
+      "citations": [
+        { "pdf_page": 872, "book_page": "819" }
+      ]
+    },
+    {
+      "id": "CCNP-024",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "Puppet Bolt connects directly to target devices over **SSH or WinRM** from a control machine to execute imperative tasks and immediately validate state without a Puppet Server/Agent infrastructure. Its two task modes are: (1) **Orchestrator-driven tasks** (leveraging Puppet Enterprise services at scale) and (2) **Standalone tasks** (connecting directly to nodes with zero Puppet infrastructure).",
+      "citations": [
+        { "pdf_page": 975, "book_page": "922" }
+      ]
+    },
+    {
+      "id": "CCNP-025",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "A Two-Tier (Collapsed Core) design merges the **Core and Distribution layers** into a single combined Core/Distribution switch tier that aggregates End-User/Endpoint Access switches. Other enterprise functional blocks connecting to the Core/Distribution layer include **Data Center/Server Farm**, **Network Services** (ISE, WLC, CUCM), **WAN Edge**, and **Internet Edge** (ESA, WSA).",
+      "citations": [
+        { "pdf_page": 686, "book_page": "633" }
+      ]
+    },
+    {
+      "id": "CCNP-026",
+      "source_doc": "doc2.pdf",
+      "difficulty": "mid",
+      "solvable": true,
+      "answer": "**Inside Static NAT** creates a permanent one-to-one mapping translating an **inside local (private) IP address** to an **inside global (public) IP address**, whereas **Outside Static NAT** translates an **outside global IP address** to an **outside local IP address** (used when external addresses overlap with internal addressing).",
+      "citations": [
+        { "pdf_page": 502, "book_page": "449" }
+      ]
+    },
+    {
+      "id": "CCNP-027",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "First, the **FIB** entry for `172.16.10.0/24` resolves recursively to the same adjacency pointer as OSPF route `10.40.40.0/24` (`10.10.10.254`). Second, CEF resolves next-hop `10.10.10.254` against the **ARP table** to find its Layer 2 MAC address and cross-references that MAC with the **MAC address table** to identify the outbound physical interface, populating the **Adjacency Information Base (AIB)** with the complete Layer 2 frame rewrite header.",
+      "citations": [
+        { "pdf_page": 82, "book_page": "29" }
+      ]
+    },
+    {
+      "id": "CCNP-028",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "Enabling `spanning-tree bpdufilter enable` stops `Gi1/0/1` from receiving BPDUs from the upstream switch, causing Loop Guard to time out and trigger **`%SPANTREE-2-LOOPGUARD_BLOCK: Loop guard blocking port GigabitEthernet1/0/1 on VLAN0001`**. In `show spanning-tree vlan 1`, `Gi1/0/1` shows Role **`Root`**, Status **`BKN*`** (Broken), and Type **`P2p *LOOP_Inc`**.",
+      "citations": [
+        { "pdf_page": 127, "book_page": "74" }
+      ]
+    },
+    {
+      "id": "CCNP-029",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "Because the MST region is not the root bridge for VLAN 1 (the IST), the PVST simulation check requires the external PVST+ domain to have a superior (lower) priority for **all** VLANs, not just VLAN 1. When SW1/SW2 advertise a superior priority for VLAN 10 while receiving a superior VLAN 1 BPDU from the PVST+ switch, the MST boundary port detects an inconsistent root state and places the boundary port into **root-inconsistent blocking for all VLANs**.",
+      "citations": [
+        { "pdf_page": 144, "book_page": "91" }
+      ]
+    },
+    {
+      "id": "CCNP-030",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "R2 installs R1's loopback as a **`/32` host route (`192.168.1.1/32`)** because R1's `Lo0` uses the default OSPF `LOOPBACK` network type. Conversely, R1 installs R2's loopback as a **`/24` subnet route (`192.168.2.0/24`)** because `ip ospf network point-to-point` forces OSPFv2 to advertise the true configured subnet mask.",
+      "citations": [
+        { "pdf_page": 250, "book_page": "197" }
+      ]
+    },
+    {
+      "id": "CCNP-031",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "In IOS XE, `show ip route ospf` queries only the **OSPFv2** process. Routes learned via the OSPFv3 IPv4 Address Family are displayed using **`show ip route ospfv3`**.",
+      "citations": [
+        { "pdf_page": 294, "book_page": "241" }
+      ]
+    },
+    {
+      "id": "CCNP-032",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "In R2's BGP table, `192.168.0.0/16` carries an unordered `AS_PATH` set containing both component external ASNs: **`{65100,65300}`** (with local origin `32768`). When advertised to R3 (`AS 65300`): (1) `summary-only` suppresses the specific `/32` routes (`192.168.1.1/32` and `192.168.2.2/32`), and (2) `as-set` causes R3 to **reject `192.168.0.0/16` due to seeing its own AS `65300` in the `AS_PATH`**, leaving R3 with no route to R1's or R2's loopbacks.",
+      "citations": [
+        { "pdf_page": 330, "book_page": "277" }
+      ]
+    },
+    {
+      "id": "CCNP-033",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "**Yes**, unless SPT switchover is explicitly disabled, R4 still initiates an SPT switchover upon receiving the first multicast packet down the RPT, sending an **`(S,G)` PIM Join** toward the source (which traverses R2) and an **`(S,G)` PIM Prune** toward the RP (R2)—even though both trees use the exact same physical path through R2.",
+      "citations": [
+        { "pdf_page": 412, "book_page": "359" }
+      ]
+    },
+    {
+      "id": "CCNP-034",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "**Transport Mode:** `[GRE IP Header (Proto 50)] [ESP Header] [GRE Flags] [Original IP Header + Data] [ESP Trailer] [ESP Auth]` — intermediate routers route using the **unencrypted outer GRE IP header**. **Tunnel Mode:** `[New IPsec IP Header (Proto 50)] [ESP Header] [GRE IP Header] [GRE Flags] [Original IP Header + Data] [ESP Trailer] [ESP Auth]` — the entire GRE packet is encrypted, and transit routers route using the **new outer IPsec IP header**.",
+      "citations": [
+        { "pdf_page": 540, "book_page": "487" }
+      ]
+    },
+    {
+      "id": "CCNP-035",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "Cloud OnRamp for SaaS continuously probes and monitors SaaS application reachability across all available WAN/Internet circuits, calculating a Quality of Experience (QoE) score from three metrics: **packet loss, latency (delay), and jitter**. It dynamically steers traffic onto the best-performing circuit and **supports load balancing across multiple Internet circuits** meeting performance thresholds.",
+      "citations": [
+        { "pdf_page": 718, "book_page": "665" }
+      ]
+    },
+    {
+      "id": "CCNP-036",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "Host A's SGT-capable access switch performs **hardware inline tagging** directly on the packet header (`SGT 123`) on its uplink. Host B's non-SGT-capable switch sends untagged IP packets (`SRC 10.1.2.1`) while propagating the `(10.1.2.1 -> SGT 456)` binding via **SXP** to the upstream SGT-capable switch, which looks up `10.1.2.1` in its IP-SGT binding table and **inserts inline tag `SGT 456`** as the packet traverses the upstream infrastructure.",
+      "citations": [
+        { "pdf_page": 822, "book_page": "769" }
+      ]
+    },
+    {
+      "id": "CCNP-037",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "NETCONF transactions are **atomic (all-or-nothing)** with no sequential ordering dependency inside a single transaction, and execute deterministically in the same order across multiple devices. When multiple parallel transactions modify **different (disjoint) areas** of a device's configuration, they run concurrently **without overwriting or interfering with one another**.",
+      "citations": [
+        { "pdf_page": 926, "book_page": "873" }
+      ]
+    },
+    {
+      "id": "CCNP-038",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "Solving $\\text{Rx Signal} = \\text{Tx Power} - \\text{Tx Cable} + \\text{Tx Antenna} - \\text{FSPL} + \\text{Rx Antenna} - \\text{Rx Cable}$: $-45 = 20 - 2 + 4 - \\text{FSPL} + 4 - 2 \\implies -45 = 24 - \\text{FSPL} \\implies \\text{FSPL} = \\mathbf{69\\text{ dB}}$. In a typical indoor Wi-Fi environment, a `69 dB` path loss corresponds to a distance of approximately **13 to 28 meters**.",
+      "citations": [
+        { "pdf_page": 580, "book_page": "527" }
+      ]
+    },
+    {
+      "id": "CCNP-039",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "Under normal conditions, `class-default` should carry minimal traffic; however, permitting a low baseline rate in `class-default` and monitoring its policy counters allows administrators to **discover newly deployed or legitimate unclassified control-plane protocols** that would otherwise be silently dropped and cause outages.",
+      "citations": [
+        { "pdf_page": 872, "book_page": "819" }
+      ]
+    },
+    {
+      "id": "CCNP-040",
+      "source_doc": "doc2.pdf",
+      "difficulty": "hard",
+      "solvable": true,
+      "answer": "The bottleneck bandwidth along the path is the T1 link at **`1544` kbps**, giving $\\lfloor 10^7 / 1544 \\rfloor = 6476$. The cumulative delay is $10 + 20,000 + 100 = 20,110\ \mu\text{s}$, divided by 10 = $2011$. Thus, $\\text{Metric} = 256 \\times (6476 + 2011) = 256 \\times 8487 = \\mathbf{2,172,672}$.",
+      "citations": [
+        { "pdf_page": 215, "book_page": "162" }
+      ]
+    },
+    {
+      "id": "CCNP-041",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable (Missing Tiebreaker Attributes):** Both paths are eBGP with identical Weight (0), Local Preference (100), locally originated status (none), AS_PATH length (2), Origin (IGP), MED (0), and eBGP-over-iBGP status. Without IGP cost to next hop, **lowest BGP Router ID**, or **lowest neighbor IP address**, R5's best-path tiebreak cannot be determined.",
+      "citations": [
+        { "pdf_page": 374, "book_page": "321" },
+        { "pdf_page": 376, "book_page": "323" }
+      ]
+    },
+    {
+      "id": "CCNP-042",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable (Missing Composite Weights & Interface Metrics):** EIGRP Wide Metrics computes composite throughput and latency using configured K1–K6 weights, `metric rib-scale`, and actual interface bandwidth/delay parameters. Because K-values, `rib-scale`, and potential interface bandwidth/delay overrides are omitted, the exact metric cannot be calculated.",
+      "citations": [
+        { "pdf_page": 215, "book_page": "162" },
+        { "pdf_page": 216, "book_page": "163" }
+      ]
+    },
+    {
+      "id": "CCNP-043",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable / Mutually Contradictory Configuration:** `spanning-tree portfast` designates `Gi1/0/10` as an edge port toward an end host (which never sends BPDUs), whereas `spanning-tree guard loop` applies only to **Root or Alternate ports** that receive BPDUs from upstream switches. Enabling Loop Guard on a PortFast port is unsupported and directly contradictory.",
+      "citations": [
+        { "pdf_page": 127, "book_page": "74" }
+      ]
+    },
+    {
+      "id": "CCNP-044",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable (Missing ARP Resolution / Incomplete Adjacency):** The CEF Adjacency Information Base (AIB) populates next-hop Layer 2 MAC rewrite headers from the **ARP table**. Because `10.12.1.2` has never resolved via ARP, no valid destination MAC address exists in the AIB (the adjacency remains incomplete/punt).",
+      "citations": [
+        { "pdf_page": 82, "book_page": "29" }
+      ]
+    },
+    {
+      "id": "CCNP-045",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable (Missing Path Loss & Receiver Parameters):** Calculating RSSI requires Free-Space Path Loss (which depends on carrier frequency and distance), receive antenna gain, and receive cable loss. With only transmit-side values provided, RSSI cannot be computed.",
+      "citations": [
+        { "pdf_page": 580, "book_page": "527" }
+      ]
+    },
+    {
+      "id": "CCNP-046",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable (Missing Traffic Cardinality & Flow Record Key Definition):** Flexible NetFlow aggregates packets into cache entries based on the unique combination of configured **match key fields** (e.g., source/destination IP, ports, protocol, ToS). A rate of 10,000 pps could represent 1 single flow entry or >4,096 distinct microflows, so exact `Current entries` cannot be derived from packet rate alone.",
+      "citations": [
+        { "pdf_page": 768, "book_page": "715" }
+      ]
+    },
+    {
+      "id": "CCNP-047",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable as a Unified MST Region (Configuration Revision Mismatch):** Two switches belong to the same MST region only if they share identical **Region Name**, **Configuration Revision Number**, and **VLAN-to-Instance Mapping Table**. Because SW1 (`revision 1`) and SW2 (`revision 2`) have mismatched revision numbers, they form two separate MST regions and fall back to CST/IST boundary interoperation rather than running MST Instance 1 across the trunk.",
+      "citations": [
+        { "pdf_page": 141, "book_page": "88" },
+        { "pdf_page": 144, "book_page": "91" }
+      ]
+    },
+    {
+      "id": "CCNP-048",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable (Missing SGACL Policy Matrix):** SGT values (`100` and `200`) are merely metadata tags; enforcement decisions depend entirely on the **Security Group ACL (SGACL)** programmed into the TrustSec matrix cell `(Source SGT 100, Destination SGT 200)` downloaded from Cisco ISE.",
+      "citations": [
+        { "pdf_page": 822, "book_page": "769" }
+      ]
+    },
+    {
+      "id": "CCNP-049",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable (Missing Interface IP & Dynamic Port Allocation State):** PAT (`overload`) translates the source IP to the current IPv4 address of `GigabitEthernet0/0` (which is not provided) and dynamically assigns an available translated source port based on existing active translations in the NAT table.",
+      "citations": [
+        { "pdf_page": 502, "book_page": "449" }
+      ]
+    },
+    {
+      "id": "CCNP-050",
+      "source_doc": "doc2.pdf",
+      "difficulty": "unsolvable",
+      "solvable": false,
+      "answer": "**Unsolvable (Missing Datastore Lock & YANG Validation State):** In NETCONF, `<commit/>` succeeds (`<ok/>`) only if the `<candidate/>` datastore is not locked by another session and the modified configuration passes all YANG schema validation (`must`/`when` constraints). Without that runtime device state, the RPC outcome cannot be determined.",
+      "citations": [
+        { "pdf_page": 926, "book_page": "873" }
+      ]
+    }
+  ]
+}
